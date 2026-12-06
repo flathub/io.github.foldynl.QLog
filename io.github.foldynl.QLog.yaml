@@ -102,8 +102,8 @@ modules:
     sources:
       - type: git
         url: https://git.code.sf.net/p/trustedqsl/tqsl
-        tag: v2.8.7
-        commit: d9e01726e54887f8241e86e789c5b91f02043ebd
+        tag: v2.8.8
+        commit: 32f31e8223109950fb326864b8844fd72408b30f
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -130,8 +130,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/foldynl/QLog.git
-        tag: v0.54.2
-        commit: eebdfd55e23679fc641fe07694a65a8a4020b32b
+        tag: v0.55.0
+        commit: d043699635d2da2126b6b8222bcc270ad039db4c
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
