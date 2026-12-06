@@ -130,8 +130,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/foldynl/QLog.git
-        tag: v0.54.2
-        commit: eebdfd55e23679fc641fe07694a65a8a4020b32b
+        tag: v0.55.0
+        commit: d043699635d2da2126b6b8222bcc270ad039db4c
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
