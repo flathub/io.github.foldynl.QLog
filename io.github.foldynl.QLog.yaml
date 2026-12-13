@@ -78,7 +78,7 @@ modules:
       - /lib/wx
       - /bin/wx-config
       - /bin/wxrc
-      - /bin/wxrc-3.2
+      - /bin/wxrc-3.4
       - /share/bakefile
       - /include
       - /lib/cmake
@@ -93,6 +93,9 @@ modules:
 
   - name: tqsl
     buildsystem: cmake-ninja
+    # Work around a GCC 15.2 link failure: undefined wxCommandEvent::Clone().
+    build-options:
+      cxxflags: -fno-devirtualize-speculatively
     config-opts:
       - -DTQSL_FLATPAK=Yes
       - -DCMAKE_BUILD_TYPE=Release
